@@ -1,0 +1,16 @@
+{
+  "name": "thinkode",
+  "description": "ThinkReview plugins for Claude Code",
+  "owner": {
+    "name": "Thinkode",
+    "url": "https://thinkreview.dev"
+  },
+  "plugins": [
+    {
+      "name": "thinkreview",
+      "source": "./plugins/thinkreview",
+      "category": "code-review",
+      "tags": ["code-review", "pull-request", "merge-request", "mcp"]
+    }
+  ]
+}

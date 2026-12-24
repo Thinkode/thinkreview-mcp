@@ -11,7 +11,7 @@ URL-only configs — then **Authenticate** in the client / portal. No token in t
 | File | Client |
 |---|---|
 | `oauth/cursor.mcp.json` | Cursor |
-| `oauth/claude.mcp.json` | Claude Code |
+| `oauth/claude.mcp.json` | Claude Code (or install the [plugin](../plugins/thinkreview/README.md)) |
 | `oauth/claude-desktop.mcp.json` | Claude Desktop (`mcp-remote` bridge; or use Connectors UI) |
 | `oauth/vscode-copilot.mcp.json` | GitHub Copilot (VS Code) |
 

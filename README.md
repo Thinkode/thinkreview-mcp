@@ -14,7 +14,7 @@ Connect **Cursor**, **Claude Code**, **Claude Desktop**, or **GitHub Copilot**, 
 | **Docs** | [thinkreview.dev/docs/mcp-integration](https://thinkreview.dev/docs/mcp-integration/) |
 | **Setup** | [portal.thinkreview.dev/mcp](https://portal.thinkreview.dev/mcp) |
 
-> This repository is for **visibility and client documentation**. ThinkReview MCP runs as a **remote hosted server**. The review engine, auth, billing, and git integrations stay on ThinkReview infrastructure and are not published here.
+> This repository holds the **Claude Code plugin** and the **client documentation**. ThinkReview MCP runs as a **remote hosted server**. The review engine, auth, billing, and git integrations stay on ThinkReview infrastructure and are not published here.
 
 ---
 
@@ -82,7 +82,23 @@ Example: [`examples/oauth/cursor.mcp.json`](examples/oauth/cursor.mcp.json)
 
 ### Claude Code
 
-CLI:
+**Plugin (recommended).** Adds the server, a review skill, and two commands. In a Claude Code session:
+
+```
+/plugin marketplace add Thinkode/thinkreview-mcp
+/plugin install thinkreview@thinkode
+```
+
+Then run `/mcp`, choose the ThinkReview server, and choose **Authenticate** (same steps as below).
+
+| Command | What it does |
+|---|---|
+| `/thinkreview:review [url]` | Reviews one pull request. Without a URL, it looks for the open pull request of the current branch. |
+| `/thinkreview:review-loop [url]` | Reviews, checks each finding against your code, fixes the real ones, and reviews again. At most 3 reviews. It asks before it changes product behaviour, commits, or pushes. It never comments on or merges the pull request. |
+
+Details: [`plugins/thinkreview`](plugins/thinkreview/README.md)
+
+**Server only.** CLI:
 
 ```bash
 claude mcp add --transport http thinkreview https://mcp.thinkreview.dev/v1
@@ -307,6 +323,6 @@ Same hosts as the ThinkReview extension:
 
 ## License
 
-Documentation and example configs in this repository are licensed under the [MIT License](LICENSE).
+The Claude Code plugin, documentation, and example configs in this repository are licensed under the [MIT License](LICENSE).
 
 The ThinkReview hosted MCP service, APIs, and review infrastructure remain proprietary to Thinkode / ThinkReview.

@@ -1,0 +1,29 @@
+{
+  "name": "thinkreview",
+  "displayName": "ThinkReview",
+  "version": "1.0.0",
+  "description": "Review a GitHub, GitLab, Azure DevOps, or Bitbucket pull request from Claude Code, then check and fix the findings with your approval.",
+  "author": {
+    "name": "Thinkode",
+    "url": "https://thinkreview.dev"
+  },
+  "homepage": "https://thinkreview.dev/features/mcp",
+  "repository": "https://github.com/Thinkode/thinkreview-mcp",
+  "license": "MIT",
+  "keywords": [
+    "thinkreview",
+    "code-review",
+    "pull-request",
+    "merge-request",
+    "mcp",
+    "github",
+    "gitlab",
+    "azure-devops",
+    "bitbucket"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://thinkreview.dev/docs/mcp-integration/",
+  "supportUrl": "https://thinkreview.dev/contact",
+  "privacyPolicyUrl": "https://thinkreview.dev/privacy-policy.html",
+  "termsOfServiceUrl": "https://thinkreview.dev/terms-of-service.html"
+}
